@@ -2,7 +2,7 @@
     "name": "run-as-root/module-withdrawal-hyva",
     "description": "Hyva Theme compatibility for zwernemann/module-withdrawal",
     "type": "magento2-module",
-    "version": "1.0.0-p2",
+    "version": "1.0.0-p4",
     "license": ["OSL-3.0"],
     "require": {
         "php": ">=7.4",
