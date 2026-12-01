@@ -1,5 +1,9 @@
 # Magento 2 Withdrawal – Hyvä Compatibility Module
 
+> **Deprecated.** From `run-as-root/module-withdrawal` 1.9.6-p1 on, the Hyvä templates are part of the
+> [base module](https://github.com/run-as-root/magento2-withdrawl), which replaces this package. Remove it with
+> `composer remove run-as-root/module-withdrawal-hyva`. It is only needed for base module versions up to 1.5.0-p2.
+
 A companion module for [Zwernemann_Withdrawal](https://github.com/Zwernemann/magento2-withdrawl) that replaces all frontend templates with Hyvä-compatible equivalents built on **Tailwind CSS** and **Alpine.js**.
 
 ---
